@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <form method="post" 
+          action="https://localhost:7169/Tienda/Productos">
+        <input type="text" name="direccion" class="form-control" />
+        <ul class="list-group">
+            <li class="list-group-item">
+                <input type="checkbox" name="producto" value="Tesla 40.000€" />
+            </li>
+            <li class="list-group-item">
+                <input type="checkbox" name="producto" value="iPhone 5.000€" />
+            </li>
+            <li class="list-group-item">
+                <input type="checkbox" name="producto" value="Ordenador Gaming 2.500€" />
+            </li>
+            <li class="list-group-item">
+                <input type="checkbox" name="producto" value="Arbitros Negreira 900.000€" />
+            </li>
+        </ul>
+        <button>Juega conmigo...</button>
+    </form>
+    
+    <h1>Pagina de juegos</h1>
+    <img src="https://img.freepik.com/vector-gratis/ninos-saltando-pierna-siguiendo-numero_1308-106530.jpg?semt=ais_user_personalization&w=740&q=80" />
+
+</div>
